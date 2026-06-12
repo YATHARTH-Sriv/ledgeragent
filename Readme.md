@@ -1,5 +1,7 @@
 # Bounty Submission For Build & Show with the Ledger Agent Stack
 
+## Use Natural Language To Perform Actions On Your Ledger
+
 In This Repo We Have An Agent with capabilities to:
 1. Get Your Wallet Address 
 2. Get Your Balance 
@@ -76,3 +78,38 @@ We Use Speculos for emulating our ledger. ( Skip if you already have simulator f
     ```Bash
     npx ts-node agent.ts
     ```
+
+---
+
+## Understanding Codebase 
+
+* **agent.ts**: 
+
+1. entry point of our application. 
+2. initializes the Ledger Agent stack and handles the interaction with the Ledger Nano S Plus emulator.
+3. uses the `@ledgerhq/device-management-kit` to discover and connect to the device, and `@ledgerhq/device-signer-kit-solana` to sign and broadcast Solana transactions.
+---
+
+
+* **getAgentAddress()**: 
+1. discovers the Ledger device, 
+2. establishes a session with it, 
+3. retrieves the Solana address derived from the BIP32 path `44'/501'/0'/0'`. 
+4. uses the Speculos emulator to interact with the device.
+---
+
+
+* **getSolanaBalance(address: string)**: 
+1. uses the `@solana/web3.js` library to fetch the balance of a given Solana address on the Devnet cluster. 
+2. converts the balance from lamports to SOL and returns it.
+--- 
+
+
+* **executeTransfer(toAddress: string, amountSOL: number)**: 
+1. This function builds, signs, and broadcasts a Solana SOL transfer transaction on Devnet. 
+2. It retrieves the from address from the Ledger device, 
+3. creates a transaction using `@solana/web3.js`, 
+4. signs it with the Ledger device, 
+5. finally broadcasts it to the Devnet cluster using the `Connection` object. 
+6. It also uses the Speculos emulator to interact with the device.
+
