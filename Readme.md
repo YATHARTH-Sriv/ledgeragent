@@ -9,7 +9,7 @@ In This Repo We Have An Agent with capabilities to:
 
 ## Setting it Up
 
-We Use Speculos for emulating our ledger.
+We Use Speculos for emulating our ledger. ( Skip if you already have simulator for Solana)
 
 ### Part 1: Setting up Simulator For Solana
 
@@ -26,8 +26,8 @@ We Use Speculos for emulating our ledger.
 3. Clone your Agent Repository (Open a new terminal tab, navigate outside app-solana, and run):
 
     ```bash 
-    git clone <YOUR_AGENT_REPO_URL>
-    cd <YOUR_AGENT_REPO_NAME>
+    git clone https://github.com/YATHARTH-Sriv/ledgeragent
+    cd ledgeragent
     ```
 
 4. Create your local bin directory inside your agent project folder and move the compiled binary into it:
