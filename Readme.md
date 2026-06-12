@@ -113,3 +113,9 @@ We Use Speculos for emulating our ledger. ( Skip if you already have simulator f
 5. finally broadcasts it to the Devnet cluster using the `Connection` object. 
 6. It also uses the Speculos emulator to interact with the device.
 
+---
+
+For Ledger Bounty <br/>
+#Sponsored
+
+--- 
