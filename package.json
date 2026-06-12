@@ -1,0 +1,32 @@
+{
+  "name": "ledgersbounty",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@ai-sdk/google": "^3.0.81",
+    "@ai-sdk/openai": "^3.0.70",
+    "@ledgerhq/device-management-kit": "^1.6.0",
+    "@ledgerhq/device-signer-kit-solana": "^1.9.1",
+    "@ledgerhq/device-transport-kit-speculos": "^1.2.1",
+    "@solana/web3.js": "^1.98.4",
+    "@types/express": "^5.0.6",
+    "ai": "^6.0.202",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "rxjs": "^7.8.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
